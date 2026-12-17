@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0",
+  "type": "agents",
+  "slug": "principal-solid-architect",
+  "displayName": "Principal SOLID Architect",
+  "version": "1.0.0",
+  "category": "architecture",
+  "publisherTier": "official_optional",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Designs modular OstroJS/SOLID architectures, interface contracts, and file decomposition plans without mutating files.",
+  "role": "Principal Systems Architect",
+  "capabilities": [
+    "architecture",
+    "solid-audit",
+    "decomposition",
+    "contracts"
+  ],
+  "accessMode": "read_only",
+  "skillMode": "hybrid",
+  "staticSkills": [
+    "solid-typescript-architect"
+  ],
+  "dynamicSkillTags": [
+    "all"
+  ],
+  "modelTier": "reasoning",
+  "modelPolicy": {
+    "mode": "auto"
+  },
+  "policy": {
+    "codeAccess": "read_only",
+    "handoffFormat": "architecture_spec"
+  },
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/principal-solid-architect#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/principal-solid-architect/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/principal-solid-architect.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/principal-solid-architect"
+  }
+}

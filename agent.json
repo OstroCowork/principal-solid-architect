@@ -45,5 +45,6 @@
     "directory": "",
     "branch": "main",
     "browseUrl": "https://github.com/OstroCowork/principal-solid-architect"
-  }
+  },
+  "agentType": "architect"
 }
